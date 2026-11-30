@@ -21,12 +21,13 @@ Read Hair & Scalp Science in your assigned pathway. The cases below are fictiona
 
 ## Feedback
 
-1. Did you finish the assigned lesson and both practice cases? Yes / No
+1. Did you finish the assigned lesson? Yes / No. Did you finish both practice cases? Yes / No.
 2. Lesson clarity (1 = difficult to follow, 5 = very clear): ___
 3. Usefulness for a client consultation (1 = low, 5 = high): ___
 4. Which instruction or screen slowed you down? ____________________
 5. Would you use or recommend this training? Yes / Maybe / No. Why? ____________________
-6. What one change would make the pilot more useful? ____________________
+6. Would you consider paying for the full course? Yes / Maybe / No. If yes or maybe, what price range would feel reasonable? ____________________
+7. What one change would make the pilot more useful? ____________________
 
 ## Facilitator review
 
