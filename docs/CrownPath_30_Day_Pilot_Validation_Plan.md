@@ -1,5 +1,7 @@
 # CrownPath 30-Day Pilot Validation Plan
 
+Start with the [CrownPath program overview](CrownPath_Program_Overview.md), then use the [Scalp Care Foundations worksheet](CrownPath_Scalp_Care_Pilot_Worksheet.md) for the practice cases.
+
 **Status:** Owner preparation  
 **First offer:** Scalp Care Foundations for barbers and cosmetologists  
 **Pilot size:** 5–10 invited testers  
